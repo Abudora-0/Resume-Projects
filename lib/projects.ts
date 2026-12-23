@@ -233,6 +233,6 @@ export const techCount = new Set(projects.flatMap((p) => p.stack)).size;
 export const liveCount = projects.filter((p) => p.live).length;
 
 /** Contact details, shared by the page, the footer and the command palette. */
-export const EMAIL = "m.abdullah21306@gmail.com";
+export const EMAIL = "abudora.dev@gmail.com";
 export const GITHUB = "https://github.com/Abudora-0";
 export const LINKEDIN = "https://www.linkedin.com/in/m-abdullah-94367b3a1/";

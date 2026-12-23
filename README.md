@@ -231,7 +231,7 @@ Then open <http://localhost:3000>. No environment variables, no database.
 
 ## Contact
 
-[GitHub](https://github.com/Abudora-0) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/m-abdullah-94367b3a1/) &nbsp;&middot;&nbsp; [m.abdullah21306@gmail.com](mailto:m.abdullah21306@gmail.com)
+[GitHub](https://github.com/Abudora-0) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/m-abdullah-94367b3a1/) &nbsp;&middot;&nbsp; [abudora.dev@gmail.com](mailto:abudora.dev@gmail.com)
 
 ## License
 

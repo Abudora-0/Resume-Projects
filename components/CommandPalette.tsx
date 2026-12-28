@@ -71,7 +71,7 @@ export function CommandPalette() {
       }
       open.push({
         id: `src-${project.slug}`,
-        label: `${project.name}: open source`,
+        label: `${project.name}: view source`,
         hint: "GitHub",
         group: "Open",
         accent: project.accent,

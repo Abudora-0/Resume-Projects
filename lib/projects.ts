@@ -95,9 +95,9 @@ export const projects: Project[] = [
     languageLabel: "a gallery instrument",
     glyph: "tessellation",
     description:
-      "Pick one of six drawing families, Waveform, Bauhaus, Halftone, Terrazzo, Ripple or Marble, and a palette, then tune seed, density, contrast, detail and turbulence until the composition is yours. Everything renders deterministically on a 2D canvas with no WebGL dependency, then exports pixel perfect for any phone, tablet or desktop up to 5K.",
+      "Pick one of twelve drawing families, from Aurora and Flow to Bauhaus and Marble, and a palette, then tune seed, density, contrast, detail and turbulence until the composition is yours. Everything renders deterministically on a 2D canvas with no WebGL dependency, then exports pixel perfect for any phone, tablet or desktop up to 5K.",
     highlights: [
-      "Six procedural drawing algorithms driven by simplex noise flow fields",
+      "Twelve procedural drawing algorithms, from noise flow fields to terrazzo",
       "Deterministic seeds, so every wallpaper is a shareable number",
       "Pixel perfect export at device presets or a custom size",
     ],
@@ -122,9 +122,9 @@ export const projects: Project[] = [
     highlights: [
       "Animated instrument gauge scoring 0 to 100 with a stamped verdict",
       "Line accurate bug, security and performance diagnostics",
-      "Groq and Llama 3.3 70B, Monaco editor, Markdown export",
+      "Groq and GPT OSS 120B, Monaco editor, Markdown export",
     ],
-    stack: ["Next.js 16", "TypeScript", "Tailwind CSS 4", "Monaco Editor", "Groq API", "Llama 3.3 70B"],
+    stack: ["Next.js 16", "TypeScript", "Tailwind CSS 4", "Monaco Editor", "Groq API", "GPT OSS 120B"],
     accent: "#ffb000",
     live: "https://codereview-sys.vercel.app",
     preview: "/previews/codereview-sys.webp",

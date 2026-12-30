@@ -64,11 +64,11 @@ A Kanban tracker for job applications that looks like a paper dossier desk, with
 
 ## Nexus
 
-<a href="https://nexus-chatboot.vercel.app"><img src="public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
+<a href="https://nexus-neural-archive.vercel.app"><img src="public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
 Ask questions about your PDFs. It runs locally on Ollama, and the hosted demo searches your files in the browser and uses Groq for answers. The look is a neon terminal.
 
-[Live](https://nexus-chatboot.vercel.app) · [Code](https://github.com/Abudora-0/Nexus)
+[Live](https://nexus-neural-archive.vercel.app) · [Code](https://github.com/Abudora-0/Nexus)
 
 ## Typeset
 

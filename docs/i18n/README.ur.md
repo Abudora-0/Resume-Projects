@@ -66,11 +66,11 @@
 
 ## Nexus
 
-<a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
+<a href="https://nexus-neural-archive.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
 اپنی PDF فائلوں سے سوال پوچھیں۔ مقامی طور پر Ollama پر چلتا ہے، ہوسٹڈ ڈیمو آپ کی فائلوں میں تلاش براؤزر ہی میں کرتا ہے اور جوابات کے لیے Groq استعمال کرتا ہے۔
 
-[لائیو](https://nexus-chatboot.vercel.app) · [کوڈ](https://github.com/Abudora-0/Nexus)
+[لائیو](https://nexus-neural-archive.vercel.app) · [کوڈ](https://github.com/Abudora-0/Nexus)
 
 ## Typeset
 

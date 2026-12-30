@@ -196,7 +196,7 @@ export const projects: Project[] = [
     ],
     stack: ["FastAPI", "Python", "React 19", "Vite", "TypeScript", "Ollama", "LanceDB", "Transformers.js"],
     accent: "#22d3ee",
-    live: "https://nexus-chatboot.vercel.app",
+    live: "https://nexus-neural-archive.vercel.app",
     source: "https://github.com/Abudora-0/Nexus",
     preview: "/previews/nexus.webp",
     embeddable: true,

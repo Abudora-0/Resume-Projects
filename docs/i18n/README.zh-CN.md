@@ -64,11 +64,11 @@
 
 ## Nexus
 
-<a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
+<a href="https://nexus-neural-archive.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
 对你的 PDF 提问。本地用 Ollama 运行，在线演示在浏览器里搜索你的文件，回答使用 Groq。风格是霓虹终端。
 
-[演示](https://nexus-chatboot.vercel.app) · [代码](https://github.com/Abudora-0/Nexus)
+[演示](https://nexus-neural-archive.vercel.app) · [代码](https://github.com/Abudora-0/Nexus)
 
 ## Typeset
 

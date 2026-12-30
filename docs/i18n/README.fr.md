@@ -64,11 +64,11 @@ Un tableau Kanban de candidatures aux airs de bureau à dossiers : chemises cart
 
 ## Nexus
 
-<a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
+<a href="https://nexus-neural-archive.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
 Posez des questions sur vos PDF. Il tourne en local avec Ollama, et la démo hébergée cherche dans vos fichiers depuis le navigateur et utilise Groq pour les réponses. L'allure est celle d'un terminal néon.
 
-[Démo](https://nexus-chatboot.vercel.app) · [Code](https://github.com/Abudora-0/Nexus)
+[Démo](https://nexus-neural-archive.vercel.app) · [Code](https://github.com/Abudora-0/Nexus)
 
 ## Typeset
 

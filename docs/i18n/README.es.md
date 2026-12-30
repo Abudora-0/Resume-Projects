@@ -66,7 +66,7 @@ Un tablero Kanban para solicitudes de empleo con aspecto de escritorio de expedi
 
 <a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
-Haz preguntas sobre tus PDF. Funciona en local con Ollama y la demo alojada usa Groq y Gemini. Su estética es la de una terminal de neón. El servidor de la demo es gratuito y puede tardar en despertar.
+Haz preguntas sobre tus PDF. Funciona en local con Ollama y la demo alojada busca en tus archivos dentro del navegador y usa Groq para las respuestas. Su estética es la de una terminal de neón.
 
 [Demo](https://nexus-chatboot.vercel.app) · [Código](https://github.com/Abudora-0/Nexus)
 

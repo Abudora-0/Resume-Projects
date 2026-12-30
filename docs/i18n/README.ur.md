@@ -68,7 +68,7 @@
 
 <a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
-اپنی PDF فائلوں سے سوال پوچھیں۔ مقامی طور پر Ollama پر چلتا ہے، ہوسٹڈ ڈیمو Groq اور Gemini استعمال کرتا ہے۔ ڈیمو سرور مفت پلان پر ہے اس لیے جاگنے میں کچھ وقت لے سکتا ہے۔
+اپنی PDF فائلوں سے سوال پوچھیں۔ مقامی طور پر Ollama پر چلتا ہے، ہوسٹڈ ڈیمو آپ کی فائلوں میں تلاش براؤزر ہی میں کرتا ہے اور جوابات کے لیے Groq استعمال کرتا ہے۔
 
 [لائیو](https://nexus-chatboot.vercel.app) · [کوڈ](https://github.com/Abudora-0/Nexus)
 

@@ -66,7 +66,7 @@ Un tableau Kanban de candidatures aux airs de bureau à dossiers : chemises cart
 
 <a href="https://nexus-chatboot.vercel.app"><img src="../../public/previews/nexus.webp" alt="Nexus screenshot" width="820" /></a>
 
-Posez des questions sur vos PDF. Il tourne en local avec Ollama, et la démo hébergée utilise Groq et Gemini. L'allure est celle d'un terminal néon. Le serveur de démo est gratuit et peut mettre un moment à se réveiller.
+Posez des questions sur vos PDF. Il tourne en local avec Ollama, et la démo hébergée cherche dans vos fichiers depuis le navigateur et utilise Groq pour les réponses. L'allure est celle d'un terminal néon.
 
 [Démo](https://nexus-chatboot.vercel.app) · [Code](https://github.com/Abudora-0/Nexus)
 

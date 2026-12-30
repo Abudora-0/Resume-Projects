@@ -188,13 +188,13 @@ export const projects: Project[] = [
     languageLabel: "a neon archive",
     glyph: "hexagon",
     description:
-      "Upload a PDF or text file and ask questions about it, powered by retrieval augmented generation. Documents are chunked, embedded and stored in LanceDB for vector search. Answers stream token by token over Server-Sent Events with source citations for every claim, plus full document summarisation and browser-persisted chat history. The chat and embedding backends are pluggable: run fully local on Ollama with nothing leaving your machine, or point at a hosted Groq and Gemini pipeline for a zero-cost public demo.",
+      "Upload a PDF or text file and ask questions about it, powered by retrieval augmented generation. Documents are chunked, embedded and searched by similarity. Answers stream token by token over Server-Sent Events with the source passages shown, plus full document summarisation and browser-persisted chat history. It runs fully local on FastAPI, LanceDB and Ollama with nothing leaving your machine. The public demo costs nothing to host: it indexes and searches inside the browser and calls Groq through a single serverless function.",
     highlights: [
-      "Pluggable backend, local Ollama by default or hosted Groq and Gemini",
+      "Local mode on Ollama with swappable chat and embedding providers",
       "Token-streamed answers over SSE with per-chunk source citations",
-      "The hosted demo runs on a free Render tier, so a quiet backend can take a moment to wake up",
+      "The hosted demo does parsing, embeddings and search in the browser, so uploads never touch a server",
     ],
-    stack: ["FastAPI", "Python", "React 19", "Vite", "TypeScript", "Ollama", "LanceDB"],
+    stack: ["FastAPI", "Python", "React 19", "Vite", "TypeScript", "Ollama", "LanceDB", "Transformers.js"],
     accent: "#22d3ee",
     live: "https://nexus-chatboot.vercel.app",
     source: "https://github.com/Abudora-0/Nexus",
